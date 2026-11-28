@@ -46,3 +46,9 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+# Ignore Android/Java signing keystore files
+*.jks
+*.keystore
+
+# Optional: Also ignore properties files storing keystore passwords
+key.properties
