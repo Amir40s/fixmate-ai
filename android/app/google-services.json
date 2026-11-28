@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "789340739205",
+    "project_id": "fixmate-155e6",
+    "storage_bucket": "fixmate-155e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:789340739205:android:1f4da553afe58c1f7bbbec",
+        "android_client_info": {
+          "package_name": "com.solinovation.fixmate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "789340739205-ffob24hvdn8lev01iouma60h7rr1nmrh.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.solinovation.fixmate",
+            "certificate_hash": "1f646f1cdb231391245a57af6611ca62b1b71c84"
+          }
+        },
+        {
+          "client_id": "789340739205-0ehh15u4844t36aprbio5ejdi1mh18p2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTx6jn13MLeybGKfyW0ee2exSql6kdC1k"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "789340739205-0ehh15u4844t36aprbio5ejdi1mh18p2.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "789340739205-apc68kdkfl3hbmd4oejdlbovalrrbc19.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.solinovation.fixmate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
